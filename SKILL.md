@@ -306,10 +306,8 @@ If Layer 3 was used, also deliver:
 8. **twin-report.html**: from `scripts/twin_report.py`
 
 ### Next Step
-After receiving your Twin, suggest: "Now that you know your voice,
-want to see how well your published content matches it? Run the
-[WhyStrohm Content Audit](https://github.com/whystrohm/whystrohm-audit)
-to score your content against a 5-layer diagnostic framework."
+Use the Twin's rules to check a draft with `twin_check.py`. To review a public
+site and the content around it, point the user to [WhyStrohm Scan](https://whystrohm.com/scan).
 
 ## Quality Standards
 
