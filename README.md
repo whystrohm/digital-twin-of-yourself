@@ -197,14 +197,11 @@ Full checklist: [SAFETY_CHECKLIST.md](SAFETY_CHECKLIST.md).
 └── tools/demo/ ............... Rebuilds the film, report still, diagram and share card
 ```
 
-## What's next
+## Use your Twin
 
-Once you have your Twin, score your published content against it:
-- **[Content Audit](https://github.com/whystrohm/whystrohm-audit)**: a 5-layer diagnostic that scores your content and rewrites one piece live.
-- **[Voice Scorer](https://github.com/whystrohm/whystrohm-voice-scorer)**: measures drift between your website voice and your social content.
-- **[Voice Extract](https://github.com/whystrohm/whystrohm-voice-extract)**: a structured voice profile from any URL.
-- **[foundrkit-lint](https://github.com/whystrohm/foundrkit-lint)**: runs banned-phrase rules on every commit. `twin_check.py --export-foundrkit` feeds it.
-- **[Ritual](https://github.com/whystrohm/ritual)**: schedules the skills to run across every brand you ship.
+Check drafts locally with [Twin Voice Tools](docs/VOICE-TOOLS.md). Use
+[WhyStrohm Scan](https://whystrohm.com/scan) to review your public site, or
+[Shotkit](https://github.com/whystrohm/shotkit) to plan and review a film.
 
 ## Changelog
 
@@ -212,13 +209,8 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 ## Work with WhyStrohm
 
-This repo is free and MIT licensed. WhyStrohm builds voice systems like this one into a company's content work.
-
-→ [whystrohm.com/pricing](https://whystrohm.com/pricing?utm_source=github&utm_medium=repo-cta&utm_campaign=2026-04-10-closed-loop)
-
-Or start with the free Scan → [whystrohm.com/scan](https://whystrohm.com/scan?utm_source=github&utm_medium=repo-cta&utm_campaign=twin-v3)
-
-See client proof → [whystrohm.com/results](https://whystrohm.com/results?utm_source=github&utm_medium=repo-cta&utm_campaign=2026-04-10-closed-loop)
+WhyStrohm makes company films and campaigns for founder-led companies.
+[Watch our films](https://whystrohm.com/films) · [Talk to us](https://whystrohm.com/apply)
 
 ## License
 

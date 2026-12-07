@@ -1,14 +1,13 @@
 # Exporting rules to foundrkit-lint
 
-[foundrkit-lint](https://github.com/whystrohm/foundrkit-lint) checks a repo's
-files for banned phrases on every commit. `twin_check.py` can export a
-Twin's phrase rules in a format it reads:
+`twin_check.py` can export phrase rules as a configuration for existing foundrkit-lint installs:
 
 ```bash
 python3 scripts/twin_check.py --rules twins/example/twin.rules.json \
   --export-foundrkit foundrkit.config.json
-npx foundrkit-lint
 ```
+
+Use [Twin Voice Tools](VOICE-TOOLS.md) to check drafts directly.
 
 ## What was verified
 

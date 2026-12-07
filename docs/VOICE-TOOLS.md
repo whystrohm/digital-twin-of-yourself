@@ -89,7 +89,7 @@ The voice scripts in `scripts/` use standard-library Python and make no network 
 |---|---|---|
 | `twin_scan.py` | One or more folders of `.md` / `.txt` | `patterns.json`: sentence lengths, hedge rate, question rate, repeated 3 to 5 word phrases, metaphor-family words (from a list you can replace), formatting habits, drift per file. Several `--corpus NAME=PATH` flags add a side-by-side comparison. |
 | `twin_report.py` | `patterns.json` | One HTML file. Inline SVG charts, light and dark, no external requests. |
-| `twin_check.py` | `twin.rules.json` and drafts | Pass or fail per rule with file, line and column. Exit code 0, 1 or 2, so it can gate CI. `--format github` puts each failure on the line in the pull request diff. `--export-foundrkit` writes the phrase rules for [foundrkit-lint](https://github.com/whystrohm/foundrkit-lint) ([what transfers and what does not](FOUNDRKIT.md)). |
+| `twin_check.py` | `twin.rules.json` and drafts | Pass or fail per rule with file, line and column. Exit code 0, 1 or 2, so it can gate CI. `--format github` puts each failure on the line in the pull request diff. `--export-foundrkit` writes the phrase rules for existing foundrkit-lint installs. See [the compatibility notes](FOUNDRKIT.md). |
 | `twin_diff.py` | Pairs of `NAME.draft.md` and `NAME.edited.md` | `twin.proposals.md`: words you always delete, sentences you always shorten, as proposed rule changes. Nothing applies until you tick it. |
 
 The rules format is in [docs/RULES.md](RULES.md).
